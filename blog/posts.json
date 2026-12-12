@@ -628,5 +628,117 @@
         "fullText": "https://www.nature.com/articles/s41598-026-57274-y_reference.pdf"
       }
     ]
+  },
+  {
+    "slug": "record-trade-values-freight-capacity-2026",
+    "title": "Why record trade values do not translate into equal freight growth",
+    "category": "logistics-supply-chain",
+    "description": "UNCTAD’s December update separates price effects, physical volumes and concentrated growth. What should supply-chain planners infer?",
+    "excerpt": "A record trade bill can coexist with modest volume growth and uneven demand across products. The distinction matters for capacity and working capital.",
+    "answer": "Does a record dollar value justify buying more freight capacity? UNCTAD’s 3 December 2026 update suggests caution: forecast goods-trade value growth is about 18%, while volume growth is about 4%. These are forecasts for 2026, not completed annual results. Capacity decisions need shipment-level evidence as well as macroeconomic context. [1]",
+    "publishedAt": "2026-12-12T08:59:50+07:00",
+    "published": true,
+    "articleType": "research",
+    "evidenceAsOf": "2026-12-12",
+    "image": {
+      "src": "https://images.pexels.com/photos/32642359/pexels-photo-32642359.jpeg?auto=compress&w=1600",
+      "page": "https://www.pexels.com/photo/airplane-cargo-loading-at-airport-terminal-32642359/",
+      "photographer": "Anderson Wei",
+      "alt": "Ground crew beside baggage and a belt loader at a Juneyao Air aircraft"
+    },
+    "sections": [
+      {
+        "heading": "A fresh release with several different clocks",
+        "paragraphs": [
+          "This article uses the December Global Trade Update, released nine days before this evidence check. It falls within the extended 30-day window, rather than the past week. Its annual projections, rolling product comparisons and quarterly balances should not be read as measurements of the same period. The central question is how to translate a trade headline into a defensible operational decision.",
+          "UNCTAD expects goods and services trade together to reach about USD 41 trillion in 2026. However, a dollar total combines quantities, prices and product composition. It does not directly measure tonnes, chargeable weight, container slots or warehouse positions. A business can face a larger invoice without needing a proportional increase in physical handling. [1]"
+        ]
+      },
+      {
+        "heading": "The arithmetic behind the gap",
+        "paragraphs": [
+          "The forecast gap is 18 − 4 = 14 percentage points. That subtraction compares growth rates; it is not an estimate of inflation. Under the simplifying identity value = price × volume, the implied price-and-mix factor would be 1.18 / 1.04 − 1 = 13.46%. Both inputs are rounded forecasts, so this is an approximate diagnostic calculation, not a published price index. [1]",
+          "For a planner, the useful separation is between financial exposure and physical demand. Procurement budgets may need more cash even when shipment counts grow slowly. Conversely, an unchanged budget can buy fewer inputs when prices rise. These are accounting implications of the relationship, not evidence that any particular firm has experienced either outcome.",
+          "A volume index also differs from a logistics workload measure. The same physical weight can require different space, handling time or temperature control. Even a perfectly measured global volume forecast cannot specify the aircraft position or warehouse labour that a particular product needs. Converting it into capacity requires a second model grounded in the shipment mix."
+        ]
+      },
+      {
+        "heading": "Fast growth is concentrated in selected products",
+        "paragraphs": [
+          "The product chart compares trade-value growth over the four quarters to September 2026 against the preceding equivalent period. AI servers increased by 104%, semiconductors by 59%, critical minerals by 61%, wind-related products by 32% and batteries by 25%. These are selected groups highlighted by UNCTAD, not an exhaustive ranking of world trade. [1]",
+          "A high growth rate does not reveal a product’s absolute contribution without its starting value. Nor does a doubling of server trade establish a doubling of server shipment weight. Higher unit prices, a shift towards more expensive equipment and more units can all raise trade value. The source does not decompose these channels for each product, so the chart cannot select among them.",
+          "This concentration creates a portfolio question. A forwarder serving technology equipment could see different demand from one serving other commodities. Yet treating every technology account as a growth opportunity would repeat the same aggregation error at a smaller scale. Customer orders, committed projects and cancellation terms are more relevant to a booking than the sector label alone."
+        ]
+      },
+      {
+        "heading": "Counterevidence and limits",
+        "paragraphs": [
+          "The volume forecast is still positive. The gap therefore does not show that global physical trade is shrinking. Equally, price-driven growth need not be commercially irrelevant: higher cargo values can affect financing requirements and the consequences of delay. The correct interpretation depends on whether the decision concerns space, cash, service reliability or revenue.",
+          "The update is institutional secondary evidence, not an experiment, and this article is analysis of that published evidence. Annual forecasts can be revised. Product classifications and changing prices limit comparisons, while global averages conceal country, customer and route differences. No causal estimate here establishes that AI investment alone produced the reported changes."
+        ]
+      },
+      {
+        "heading": "What a defensible capacity decision needs",
+        "paragraphs": [
+          "A practical response is to maintain separate forecasts for shipment volume and shipment value. For a hypothetical equipment importer, the first would track expected pieces, dimensions, gross weight and delivery windows; the second would track invoice value and payment timing. The macro update helps challenge assumptions, while the order book supplies the operational quantities.",
+          "Capacity commitments can then be tested against delays or cancellations in the largest accounts. The aim is not to guess a single global growth number more precisely. It is to identify which assumptions make a local commitment fragile. Before signing for additional space, ask whether the evidence supports more physical cargo, more valuable cargo, or both—and whether the contract remains workable if that distinction changes."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "UN Trade and Development (UNCTAD)",
+        "citeAuthor": "UNCTAD",
+        "year": "2026",
+        "title": "Global Trade Update (December 2026): Global trade set to reach another record amid concentrated growth and shifting trade patterns",
+        "publisher": "United Nations",
+        "url": "https://unctad.org/publication/global-trade-update-december-2026",
+        "accessed": "12 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Forecast growth in global goods trade: value and volume",
+        "unit": "% annual growth",
+        "period": "2026 forecast, released 3 December 2026",
+        "method": "UNCTAD’s rounded forecasts for global goods trade. Value is measured in current US dollars; volume adjusts for price changes. Bars start at zero. Forecasts are not final annual observations.",
+        "sourceIds": [
+          1
+        ],
+        "labels": [
+          "Value",
+          "Volume"
+        ],
+        "values": [
+          18,
+          4
+        ]
+      },
+      {
+        "type": "bar",
+        "title": "Trade-value growth in selected product groups",
+        "unit": "% year-on-year growth in trade value",
+        "period": "Four quarters to September 2026 versus the equivalent previous period",
+        "method": "Selected groups reported by UNCTAD, with no transformation. Values are nominal trade-value growth, not weight or unit growth. Selection is not an exhaustive sector ranking; bars start at zero.",
+        "sourceIds": [
+          1
+        ],
+        "labels": [
+          "AI servers",
+          "Semiconductors",
+          "Critical minerals",
+          "Wind products",
+          "Batteries"
+        ],
+        "values": [
+          104,
+          59,
+          61,
+          32,
+          25
+        ]
+      }
+    ]
   }
 ]
