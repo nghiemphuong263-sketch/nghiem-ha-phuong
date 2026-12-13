@@ -740,5 +740,129 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "southeast-asia-clean-investment-project-finance-test",
+    "title": "Southeast Asia’s clean investment growth still needs a project-level test",
+    "description": "The IEA’s new regional efficiency toolkit shows why more clean investment does not automatically make an energy-saving project financeable.",
+    "excerpt": "A new policy toolkit meets an older investment record. The useful question for lenders is how regional progress becomes measurable savings and reliable repayment.",
+    "answer": "Does rising clean energy investment mean efficiency projects are becoming easy to finance? No such conclusion follows from regional totals. The IEA’s Southeast Asia toolkit, published on 11 December 2026, offers a timely reason to examine the gap between capital flowing into an energy system and a borrower’s ability to repay from verified savings. [2]",
+    "category": "sustainable-finance-carbon-markets",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-13T08:58:45+07:00",
+    "evidenceAsOf": "2026-12-13",
+    "image": {
+      "src": "https://images.pexels.com/photos/9799727/pexels-photo-9799727.jpeg?auto=compress&w=1600",
+      "page": "https://www.pexels.com/photo/aerial-photography-of-solar-panels-9799727/",
+      "photographer": "Kindel Media",
+      "alt": "Aerial view of solar-panel canopies above a parking lot"
+    },
+    "sections": [
+      {
+        "heading": "A new toolkit, historical investment figures",
+        "paragraphs": [
+          "The financing chapter reports clean energy investment rising from USD 30 billion in 2015 to USD 47 billion in 2025, while fossil fuel investment falls from USD 70 billion to USD 50 billion. These are the latest historical endpoints stated in that chapter, not a December 2026 investment observation. The chart reproduces the published dollar figures without an inflation adjustment. [2]",
+          "The comparison matters because the distance between the two investment categories narrowed substantially. It does not identify spending on efficiency alone: clean energy is a broader category. Solar generation, for example, changes the source of electricity, whereas more efficient equipment reduces the energy needed to provide a service. The photograph illustrates clean energy infrastructure, not a measured efficiency outcome."
+        ]
+      },
+      {
+        "heading": "What the arithmetic establishes",
+        "paragraphs": [
+          "Using the rounded endpoints, clean investment increased by (47 − 30) / 30 × 100 = 56.7%, while fossil investment declined by (50 − 70) / 70 × 100 = −28.6%. The dollar gap narrowed from 40 to 3 billion. These are calculations from the toolkit’s figures, not estimates of policy impact or inflation-adjusted growth. [2]",
+          "The earlier Southeast Asia Energy Outlook describes the increase in clean investment since 2015 as 60%. That is broadly consistent with the direction and approximate scale of the rounded comparison, but the two descriptions should not be forced into exact equality. This article retains the toolkit’s published endpoints and does not reverse-engineer unreported precision. [3]",
+          "A smaller aggregate gap can coexist with projects being rejected. A lender finances a specific borrower under a specific contract. Regional spending does not establish that borrower’s creditworthiness, the quality of its equipment supplier or whether the projected savings will arrive before debt payments fall due. This is the level at which the financing question becomes useful."
+        ]
+      },
+      {
+        "heading": "Energy savings need a credible comparison",
+        "paragraphs": [
+          "For a hypothetical factory replacing a cooling system, a lower electricity bill is an incomplete outcome measure. Production may have fallen, operating hours may have changed, or the tariff may have been reduced. A defensible comparison would examine energy use alongside useful output and operating conditions. These are proposed appraisal questions, not findings from a factory study.",
+          "A baseline also needs a rule for adjustment. If output rises after installation, total energy consumption could increase even though energy per unit improves. If output collapses, consumption could fall without a technological improvement. The financing model should distinguish the equipment’s performance from changes in activity, rather than reward any reduction in the meter reading.",
+          "This concern has wider support. The IEA’s November global efficiency report distinguishes underlying efficiency progress from forced reductions in consumption during an energy crisis. It therefore provides counterevidence to the assumption that every improvement in an aggregate energy indicator represents a better service delivered with less energy. It is context, not a new regional project evaluation. [1]"
+        ]
+      },
+      {
+        "heading": "Financing design changes who carries uncertainty",
+        "paragraphs": [
+          "A useful loan assessment would connect expected savings to cash flow after maintenance, monitoring and financing costs. It would also ask who pays when performance disappoints. A performance promise has different value when backed by a capable service provider, a clear measurement protocol and enforceable obligations. None of these features can be inferred from a regional investment bar chart.",
+          "Public support can address a specific constraint, but choosing the instrument requires a diagnosis. If small transactions are expensive to assess, repeatable documentation may matter. If repayment depends on uncertain performance, clearer measurement and risk allocation may matter more. Cheaper funding cannot by itself repair an unreliable baseline or an installation that fails to operate as promised."
+        ]
+      },
+      {
+        "heading": "What the evidence can support",
+        "paragraphs": [
+          "The toolkit is policy guidance, and the historical investment comparison is descriptive secondary data. Neither identifies the causal effect of a financing instrument on defaults, energy savings or emissions. Country conditions, prices and project composition vary. The investment totals also provide no distribution across firm sizes, so they cannot establish that smaller borrowers share equally in the progress.",
+          "The practical implication is to use the regional trend as a reason to investigate opportunities, then require project evidence before committing capital. A credible efficiency proposal explains the service being delivered, the adjusted baseline, the expected savings and the party responsible for underperformance. Rising investment makes that discipline more relevant; it does not replace it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "International Energy Agency (IEA)",
+        "citeAuthor": "IEA",
+        "year": "2026a",
+        "title": "Energy Efficiency 2026",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/energy-efficiency-2026/executive-summary",
+        "accessed": "13 December 2026"
+      },
+      {
+        "author": "International Energy Agency (IEA)",
+        "citeAuthor": "IEA",
+        "year": "2026b",
+        "title": "Southeast Asia Energy Efficiency Policy Toolkit",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/southeast-asia-energy-efficiency-policy-toolkit/financing-energy-efficiency",
+        "accessed": "13 December 2026"
+      },
+      {
+        "author": "International Energy Agency (IEA)",
+        "citeAuthor": "IEA",
+        "year": "2026c",
+        "title": "Southeast Asia Energy Outlook 2026",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/southeast-asia-energy-outlook-2026/executive-summary",
+        "accessed": "13 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "unit": "USD billion",
+        "period": "Southeast Asia, 2015 and 2025; cited in toolkit published 11 December 2026",
+        "method": "Rounded historical dollar amounts stated in the financing chapter. No currency or inflation adjustment by this article. Clean energy is broader than energy efficiency. Two endpoints do not describe intervening annual changes. Bars start at zero.",
+        "sourceIds": [
+          2
+        ],
+        "labels": [
+          "2015",
+          "2025"
+        ],
+        "title": "Clean energy investment in Southeast Asia",
+        "values": [
+          30,
+          47
+        ]
+      },
+      {
+        "type": "bar",
+        "unit": "USD billion",
+        "period": "Southeast Asia, 2015 and 2025; cited in toolkit published 11 December 2026",
+        "method": "Rounded historical dollar amounts stated in the financing chapter. No currency or inflation adjustment by this article. Clean energy is broader than energy efficiency. Two endpoints do not describe intervening annual changes. Bars start at zero.",
+        "sourceIds": [
+          2
+        ],
+        "labels": [
+          "2015",
+          "2025"
+        ],
+        "title": "Fossil fuel investment in Southeast Asia",
+        "values": [
+          70,
+          50
+        ]
+      }
+    ]
   }
 ]
