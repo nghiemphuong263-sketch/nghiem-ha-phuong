@@ -864,5 +864,78 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "how-to-audit-training-outcomes-linked-records",
+    "title": "How to audit training-outcome claims from linked records",
+    "description": "A practical guide to checking populations, linkage, denominators and causal claims before using administrative training data.",
+    "excerpt": "Linked records can follow learners into employment. A useful audit checks who is visible, what is measured and which conclusions the design supports.",
+    "answer": "Before accepting a training-success headline, define the population, trace the record linkage, inspect missing outcomes and ask what comparison supports the claim. The OECD’s report published on 10 December 2026 shows why linking education and employment records is useful. The workflow below is an editorial method for reviewing such evidence, not a new evaluation or a claim that access alone establishes impact. [1]",
+    "category": "research-methods",
+    "articleType": "how-to",
+    "published": true,
+    "publishedAt": "2026-12-14T08:59:20+07:00",
+    "image": {
+      "src": "https://images.pexels.com/photos/5124870/pexels-photo-5124870.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page": "https://www.pexels.com/photo/person-writing-on-spiral-notebook-5124870/",
+      "photographer": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "alt": "Hands writing in a spiral planner beside books and a pen; illustrative study-planning photograph."
+    },
+    "sections": [
+      {
+        "heading": "1. Turn the headline into a precise question",
+        "paragraphs": [
+          "Start with the decision the evidence is meant to inform. Is the question whether learners completed a course, found work, earned more or used a new skill? These outcomes are related, but they are not interchangeable. Write down the programme, eligible population, outcome and follow-up window before examining the most attractive result.",
+          "For a hypothetical logistics course, a useful question might be whether entrants are in registered employment at a specified point after enrolment. That question differs from whether completers report satisfaction. Keep the initial wording visible so that a convenient available variable does not silently replace the intended outcome."
+        ]
+      },
+      {
+        "heading": "2. Map the records before analysing them",
+        "paragraphs": [
+          "List which system supplies each field, who creates it and why. An enrolment register may record participation, while payroll records measure a different part of a person’s working life. The OECD describes administrative data as records produced through routine public systems and explains the value of connecting them across domains. Its release is recent; the examples do not represent one newly observed cohort. [1]",
+          "Record the unit of observation. One row might mean a person, a course episode or a monthly payment. Check duplicate identifiers and repeated enrolments before merging. Otherwise, a learner taking several courses can appear to be several successful people. Preserve a reproducible rule for selecting or aggregating records."
+        ]
+      },
+      {
+        "heading": "3. Account for everyone in the denominator",
+        "paragraphs": [
+          "Keep separate counts for eligible people, entrants, completers, linked records and observed outcomes. Ask whether linkage failures differ across groups or over time. A high matching rate is useful, but does not establish that the remaining records are representative. People whose records are missing may have systematically different experiences.",
+          "An observed employment proportion is employed people divided by people with a usable employment observation. State that denominator explicitly. If you also report a proportion of all entrants, explain how unknown outcomes are treated. An unmatched record is not automatically evidence of unemployment; changing that assumption can change the apparent success rate."
+        ]
+      },
+      {
+        "heading": "4. Separate follow-up outcomes from programme effects",
+        "paragraphs": [
+          "A result after training establishes timing, not necessarily causation. Ask what would likely have happened without the programme. Participants may already differ in motivation, qualifications or access to employers. A comparison group helps only when the reasons for its selection and the remaining differences are credible and clearly described.",
+          "Before interpreting an estimated effect, inspect the evaluation design, baseline measures and uncertainty. Do not treat a before-and-after improvement as the programme’s contribution when hiring conditions changed at the same time. If no credible counterfactual is available, describe the finding as an outcome pattern and explain what further evidence would be needed."
+        ]
+      },
+      {
+        "heading": "5. Check whether the measure captures the intended benefit",
+        "paragraphs": [
+          "Registered employment does not by itself show job quality, skill use or secure hours. Earnings may change because hours changed. Administrative coverage may also exclude some forms of work. Read the variable definition before deciding that an empty field means a negative outcome. Where the data cannot answer the question, narrow the conclusion.",
+          "Use subgroup comparisons to investigate uneven outcomes, while checking small denominators and disclosure risks. A striking percentage in a tiny group can be unstable and potentially identifying. Follow the data provider’s access and output rules; a public-facing review should not expose individual records merely to make its reasoning look transparent."
+        ]
+      },
+      {
+        "heading": "6. Write a conclusion that another reader can audit",
+        "paragraphs": [
+          "Finish with the population, period, outcome definition, denominator, comparison and main limitation in plain language. Distinguish a measured result from an explanation you consider plausible. Save the source version, extraction rules and analysis steps so a later revision can be traced. These practical checks are proposed review steps, not a validated scoring system.",
+          "The useful deliverable is a short evidence note: what the records show, what they leave unknown and what decision they can support. If an impact claim fails the comparison test, retain the descriptive information rather than discarding the whole dataset. Better wording can preserve useful evidence while preventing a stronger conclusion than the design allows."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026",
+        "title": "Leveraging Administrative Data for Skill Policies",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://doi.org/10.1787/2491bba9-en",
+        "accessed": "14 December 2026"
+      }
+    ]
   }
 ]
