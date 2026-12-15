@@ -937,5 +937,113 @@
         "accessed": "14 December 2026"
       }
     ]
+  },
+  {
+    "slug": "ai-employment-early-career-opportunities",
+    "title": "Why limited AI job losses can still matter for early careers",
+    "description": "New OECD evidence separates broad AI use from concentrated employment adjustments. What does that mean for the first steps of a career?",
+    "excerpt": "Overall employment stability and a difficult first job search can coexist. The important distinction is between the scale of reported losses and who bears them.",
+    "answer": "Can relatively little AI-related displacement coexist with pressure on early-career workers? OECD evidence suggests that it can. The signal concerns a small subset of employers, so it does not establish a general collapse in graduate opportunities. It does justify examining entry routes and learning opportunities separately from overall headcount. [2]",
+    "category": "personal-development",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-15T09:00:46+07:00",
+    "evidenceAsOf": "2026-12-15",
+    "image": {
+      "src": "https://images.pexels.com/photos/5985294/pexels-photo-5985294.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page": "https://www.pexels.com/photo/person-working-on-laptop-sitting-at-wooden-table-with-books-5985294/",
+      "photographer": "cottonbro studio",
+      "alt": "A hand at a laptop beside stacked books on a wooden table"
+    },
+    "sections": [
+      {
+        "heading": "Two December releases answer different questions",
+        "paragraphs": [
+          "A working paper released on 11 December 2026 reports evidence from a 2026 survey across 62 countries. Daily workplace AI use averages 6% of adults across OECD countries; core-task use is reported by 20% of employed respondents. These have different denominators and cannot be subtracted to measure a single adoption gap. [1]",
+          "The new release makes workforce adjustment timely, but it does not measure layoffs. For that question, the relevant companion is the OECD’s employment brief published on 1 December, within the extended 30-day window. Its 2026 employer survey asks about the preceding year. These are reported experiences, not a count of December job losses. [2]"
+        ]
+      },
+      {
+        "heading": "Reading the chart’s restricted denominator",
+        "paragraphs": [
+          "Among AI-adopting employers reporting AI-related headcount reductions, 47% say early-career staff were more affected than advanced-career staff; 44% report equal impact and 9% the opposite. The chart reproduces this conditional comparison, excluding Japan because its questionnaire wording differed. It is not a distribution of all workers or all adopting firms. [2]",
+          "The arithmetic is straightforward: 47 + 44 + 9 = 100%, and the gap between the two directional responses is 38 percentage points. Dividing 47 by 9 gives about 5.2, but that is a ratio of employer-response shares. It is not evidence that a junior worker faces 5.2 times the probability of dismissal.",
+          "The brief places the early-career pattern at only 1.7% of all AI-adopting employers. That small overall prevalence is essential counterevidence to an alarming reading of the 47% bar. It also limits what can be inferred about particular countries or industries. The conditional pattern matters without being representative of the whole labour market. [2]"
+        ]
+      },
+      {
+        "heading": "Why headcount and opportunity can diverge",
+        "paragraphs": [
+          "Consider a hypothetical team that retains its existing staff but leaves an entry-level vacancy unfilled. Its current headcount may look stable while access for a new applicant becomes harder. That example illustrates a measurement issue; it is not a reported case or an estimate of how frequently employers behave this way.",
+          "A second distinction is between completing a task and learning through it. If a junior analyst drafts a first comparison, receives feedback and corrects errors, the activity can build judgement as well as produce output. Automating the first draft may save time, yet the organisation still needs a way for beginners to practise interpreting evidence.",
+          "This is a plausible organisational mechanism, not a causal finding from the surveys. Removing routine work could also free supervisors to provide richer training. The direction depends on how work is redesigned. An employer that automates drafting while expanding supervised review presents a different learning environment from one that removes both the task and the junior role."
+        ]
+      },
+      {
+        "heading": "What the evidence leaves unresolved",
+        "paragraphs": [
+          "The employment survey programme covers over 8,000 employers and over 22,000 workers across 13 OECD countries, with worker-only coverage in Belgium and Poland. Those counts describe the broader programme, not the chart’s restricted subgroup. Employer assessments can illuminate decisions but are not a randomised comparison of otherwise identical organisations adopting and avoiding AI. [3]",
+          "Differences in business demand, financing conditions and sector composition could accompany AI adoption. Employer attribution does not isolate these forces. Neither paper supplies a reliable forecast for an individual graduate in Vietnam. Applying the result locally would require evidence on relevant employers, vacancies, hiring criteria and changes over time."
+        ]
+      },
+      {
+        "heading": "A more useful career signal",
+        "paragraphs": [
+          "For an applicant, the implication is to examine how a role builds demonstrable competence. A work sample that explains a decision, checks source data and identifies an unresolved trade-off reveals more than a claim of tool familiarity alone. This is an editorial recommendation, not evidence that a particular portfolio format improves hiring outcomes.",
+          "For employers, the parallel question is whether junior development survives changes in task allocation. Tracking entry-level vacancies, supervised practice and progression alongside total staff would make that question visible. Limited displacement today is reassuring about scale, but it is not a reason to stop examining who gets the opportunity to become experienced tomorrow."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "Filippucci, F., Gal, P., Kozluk, T., Schief, M., Unsal, F. and Cancellieri, A.",
+        "citeAuthor": "Filippucci et al.",
+        "year": "2026",
+        "title": "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI",
+        "publisher": "OECD Publishing, Paris, OECD Artificial Intelligence Papers, No. 71",
+        "url": "https://doi.org/10.1787/ab2795bf-en",
+        "accessed": "15 December 2026"
+      },
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026b",
+        "title": "The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+        "accessed": "15 December 2026"
+      },
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026a",
+        "title": "OECD AI surveys of employers and workers",
+        "publisher": "OECD",
+        "url": "https://www.oecd.org/en/about/projects/aisurveysofemployersandworkers.html",
+        "accessed": "15 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Career-stage impact within employers reporting AI-related reductions",
+        "unit": "% of the restricted employer subgroup",
+        "period": "2026 OECD employer survey; reductions in the preceding year; brief released 1 December 2026",
+        "method": "Figure 2 and accompanying text. Country-average responses among AI-adopting employers saying AI played a major or minor role in headcount reductions. Japan excluded because question wording differed. Values describe which career group was more affected, not individual dismissal probabilities. No transformation; zero-based bars. Reported categories sum to 100%.",
+        "sourceIds": [
+          2
+        ],
+        "labels": [
+          "Early-career more",
+          "Equal impact",
+          "Advanced-career more"
+        ],
+        "values": [
+          47,
+          44,
+          9
+        ]
+      }
+    ]
   }
 ]
