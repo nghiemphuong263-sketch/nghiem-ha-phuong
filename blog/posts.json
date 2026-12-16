@@ -1045,5 +1045,103 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "skydive-speed-claims-different-clocks",
+    "title": "Skydive’s speed claims measure different clocks",
+    "description": "OpenAI’s new computer-use release reports faster responses and shorter tasks. Their different denominators matter when assessing workflow gains.",
+    "excerpt": "A faster click response is not the same measurement as a faster completed workflow. Skydive’s launch offers a useful case for reading AI performance claims carefully.",
+    "answer": "How much faster will computer-use AI make a whole task? OpenAI’s 14 December 2026 Skydive announcement reports around 2 minutes per benchmark task against 11 minutes previously. That is an encouraging vendor-reported comparison, but it measures a different clock from response latency and does not establish the saving for an untested business workflow. [1]",
+    "category": "applied-ai",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-16T08:59:44+07:00",
+    "evidenceAsOf": "2026-12-16",
+    "image": {
+      "src": "https://images.pexels.com/photos/5985294/pexels-photo-5985294.jpeg?auto=compress&w=1600",
+      "page": "https://www.pexels.com/photo/person-working-on-laptop-sitting-at-wooden-table-with-books-5985294/",
+      "photographer": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "alt": "A hand at a laptop beside stacked books on a wooden table"
+    },
+    "sections": [
+      {
+        "heading": "A release with two kinds of speed",
+        "paragraphs": [
+          "The announcement reports response-time improvements of 17 times at Default speed and 26 times at Fastest, relative to the same model in existing ChatGPT computer use. Separately, its task-time comparison uses GPT-6.1 Terra and cites OSWorld 2.1. These are launch-date evaluation claims, not observations of productivity across customers. The exact test dates are not stated in the launch text. [1]",
+          "The chart therefore compares only the two published task durations. It does not put response speed, accuracy and elapsed minutes on one axis. Combining them would suggest a common measurement that the source does not provide. Keeping the clocks separate is the first step towards deciding what the release actually changes for a user."
+        ]
+      },
+      {
+        "heading": "What the task-time calculation says",
+        "paragraphs": [
+          "Using the approximate published times, 11 / 2 = 5.5 times faster, while (11 − 2) / 11 × 100 = 81.8% less elapsed time. The absolute difference is about 9 minutes per benchmark task. These calculations describe the reported comparison; their apparent precision should not obscure that the inputs are rounded. [1]",
+          "A latency improvement need not translate proportionally into total task time. A workflow includes waiting for software, locating information, deciding what to do and checking the result. Accelerating one component leaves the others in place. The difference between the response and task ratios is therefore not inherently contradictory, although the published summary does not decompose the contribution of each component.",
+          "Nor is task duration automatically the cost of a successful result. If a process sometimes needs a second attempt or a person must repair the output, those activities belong in the comparison. A useful economic question is total time and cost per acceptable deliverable, including review, rather than a stopwatch result detached from quality."
+        ]
+      },
+      {
+        "heading": "Benchmark identity limits cross-source comparisons",
+        "paragraphs": [
+          "The benchmark page linked by the announcement currently identifies itself as OSWorld 2.0, whereas the release names 2.1. The page describes long workflows and separate completion and partial-credit metrics. This is useful background, but its model results cannot safely be treated as the same evaluation used for the launch claim without matching the task set and protocol. [2]",
+          "That mismatch does not prove the speed claim is wrong. It means a reader lacks enough aligned detail to reproduce a cross-source ranking from these pages alone. This article therefore does not compare the new system with the benchmark page’s other models, or derive a human-versus-agent speed claim from differently described evaluations."
+        ]
+      },
+      {
+        "heading": "What a workplace comparison would need",
+        "paragraphs": [
+          "Consider a hypothetical analyst preparing a supplier comparison. The deliverable might need correct prices, comparable units, current availability and a defensible recommendation. A fast interaction with the browser helps only part of that job. A comparison should keep the input documents, required fields and acceptance criteria consistent, then include the time spent checking the final recommendation.",
+          "The most informative trial would record unsuccessful attempts as well as completed ones. It would also distinguish unattended elapsed time from a person’s active supervision. Saving ten minutes of waiting is a different operational benefit from saving ten minutes of concentrated review. Neither is worthless, but they affect capacity and staffing decisions differently.",
+          "A launch benchmark and such a trial answer complementary questions. The benchmark can indicate a technical improvement under its evaluation conditions. A local trial tests whether that improvement survives the organisation’s documents, applications, interruptions and quality standards. Neither should be substituted for the other when estimating a business case."
+        ]
+      },
+      {
+        "heading": "The implication for AI evaluation",
+        "paragraphs": [
+          "The evidence is a vendor evaluation, not an independent replication or a study conducted for this article. Faster execution is valuable, yet uncertainty remains about task selection, detailed timing distributions and transfer to other environments. Rounded averages also cannot show whether a few slow cases dominate the work a particular team actually does.",
+          "The defensible conclusion is narrow and useful: the reported task-time improvement is substantial in the stated comparison. For deployment decisions, ask which clock improved, whether quality remained acceptable and how much human effort the complete process required. That makes a speed claim relevant to a workflow without turning it into a universal productivity promise."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "OpenAI",
+        "citeAuthor": "OpenAI",
+        "year": "2026",
+        "title": "Meet Skydive",
+        "publisher": "OpenAI",
+        "url": "https://openai.com/index/meet-skydive/",
+        "accessed": "16 December 2026"
+      },
+      {
+        "author": "Yuan, M., Zhou, Z., Xiong, X., Wu, W., Sun, J., Song, J., Cui, K., Wang, B., Wu, H., Li, Y., Lu, D., Lu, H., Zhen, Q., Wang, X., Deng, J., Yang, Y., Chen, C., Zheng, B., Su, A., Yu, X., Zou, H., Agashe, S., Lu, X.H., Kaur, M., Qi, Z., Chen, V.S., Sala, F., Liu, D., Lin, J., Yu, Z., Su, Y., Reddy, S., Wang, X.E., Qi, P., Xie, T. and Yu, T.",
+        "citeAuthor": "Yuan et al.",
+        "year": "n.d.",
+        "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+        "publisher": "OSWorld 2.0 project, XLANG Lab",
+        "url": "https://osworld-v2.xlang.ai/",
+        "accessed": "16 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Vendor-reported elapsed time per benchmark task",
+        "unit": "minutes per task (approximate)",
+        "period": "Evaluation reported 14 December 2026; exact test dates not stated",
+        "method": "OpenAI’s launch comparison of GPT-6.1 Terra in existing ChatGPT computer use and Skydive, citing OSWorld 2.1. Rounded times reproduced without transformation. The chart is not an independent replication and does not show a success-rate distribution. Task time differs from response latency. Bars start at zero.",
+        "sourceIds": [
+          1
+        ],
+        "labels": [
+          "Existing computer use",
+          "Skydive"
+        ],
+        "values": [
+          11,
+          2
+        ]
+      }
+    ]
   }
 ]
