@@ -1253,5 +1253,103 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "coal-outlook-transition-finance-risk",
+    "title": "Coal’s modest projected decline still leaves a financing risk",
+    "description": "The IEA’s new coal outlook makes a conditional decline visible. Its small scale and dependence on gas prices matter for transition-finance assumptions.",
+    "excerpt": "A lower global coal-demand forecast is not a project cash-flow forecast. The distinction matters when testing a transition plan.",
+    "answer": "Does the IEA’s new coal outlook provide a reliable timetable for financing the energy transition? It supplies a conditional market outlook, rather than a guaranteed exit path. The report released on 17 December 2026 puts 2026 demand at an expected 8.9 billion tonnes and describes a possible decline to 8.64 billion tonnes in 2031 if LNG prices normalise as assumed. [1]",
+    "category": "sustainable-finance-carbon-markets",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-18T09:01:12+07:00",
+    "evidenceAsOf": "2026-12-18",
+    "image": {
+      "src": "https://images.pexels.com/photos/9799727/pexels-photo-9799727.jpeg?auto=compress&w=1600",
+      "page": "https://www.pexels.com/photo/aerial-photography-of-solar-panels-9799727/",
+      "photographer": "Kindel Media",
+      "alt": "Aerial view of solar-panel canopies above a parking lot",
+      "license": "https://www.pexels.com/license/"
+    },
+    "sections": [
+      {
+        "heading": "A fresh report with an unfinished observation year",
+        "paragraphs": [
+          "The publication is one day old, but the 2026 figure is still an estimate for a year in progress. The 2031 figure is a forecast tied to LNG prices returning to pre-conflict levels by early 2028. Neither endpoint is a completed observation of the future. The chart preserves that distinction and does not invent values for the intervening years. [1]",
+          "This is a different question from whether clean technologies are expanding. A transition can involve new low-emissions supply alongside persistent fossil fuel demand. For financing, the relevant issue is whether the assumptions behind a borrower’s investment, operating costs and repayment schedule remain workable when those developments occur together."
+        ]
+      },
+      {
+        "heading": "A small decline over five years",
+        "paragraphs": [
+          "Using the rounded endpoints, 8.90 − 8.64 = 0.26 billion tonnes, or 260 million tonnes. Relative to the 2026 estimate, that is 0.26 / 8.90 × 100 = about 2.9% over five years. It is a cumulative change, not a 2.9% annual fall. The calculation adds interpretation to the published levels without creating a new forecast. [1]",
+          "A modest change in the global total can still hide substantial differences among assets. A mine supplying an expanding local market, a power station competing with gas and an industrial user needing a particular coal grade face different demand conditions. A global tonnage trajectory cannot determine each asset’s revenue or operating lifetime.",
+          "Tonnes also do not directly measure emissions. Coal quality, how it is used and the efficiency of the equipment affect the relationship between fuel consumption and emissions. The chart therefore cannot verify an emissions-reduction target. A transition plan needs its own emissions boundary, baseline and measurement approach, rather than a percentage borrowed from global demand."
+        ]
+      },
+      {
+        "heading": "The shock changes relative fuel economics",
+        "paragraphs": [
+          "The IEA attributes the changed near-term outlook partly to higher LNG prices encouraging coal use in gas-importing economies. It also identifies weather effects: India’s demand is expected to rise by 7%, while China’s is broadly flat. These are regional explanations and estimates, not evidence that every coal-consuming market responds identically. [2]",
+          "The implication is that exposure extends beyond a single commodity price. A borrower can face changing electricity costs, fuel substitution and demand from customers at the same time. Testing only a coal-price assumption would miss some of those connections. The useful question is which combination of conditions makes the plan difficult to deliver.",
+          "For a hypothetical industrial retrofit, higher gas prices might change the expected cost saving even if the equipment performs as designed. That does not establish that the retrofit is unattractive. It means the technical case and the cash-flow case need to be connected explicitly, with a clear account of who bears fuel-price risk during repayment."
+        ]
+      },
+      {
+        "heading": "A financing interpretation that can be tested",
+        "paragraphs": [
+          "A lender reviewing such a plan could compare a case in which fuel markets normalise with one in which expensive gas persists. These would be analyst-designed sensitivities, not additional IEA scenarios. Each should use transparent assumptions for operating hours, input costs, product demand and capital spending so the reason for a weaker repayment outcome remains visible.",
+          "The same discipline applies to milestones. Announcing new capacity differs from commissioning equipment; commissioning differs from achieving sustained operating savings. A financing agreement can identify evidence needed at each stage without assuming that the global coal forecast guarantees local implementation. These are proposed appraisal principles, not findings from a loan-performance study."
+        ]
+      },
+      {
+        "heading": "Counterevidence and limits",
+        "paragraphs": [
+          "The outlook is not uniformly pessimistic. The IEA expects declining coal use in advanced economies over the coming five years, while low-emissions power continues to reshape markets. That supports the possibility of structural change even when an energy shock temporarily moves demand in the other direction. A short-term increase alone cannot prove that the transition has stopped. [2]",
+          "Both sources are IEA publications discussing the same report, so they are not independent confirmations. Policy, weather and geopolitical developments can change the path. The practical lesson for transition finance is to make those dependencies visible: a conditional, modest global decline can inform a plan, but project evidence must carry the repayment and emissions claims."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "International Energy Agency (IEA)",
+        "citeAuthor": "IEA",
+        "year": "2026a",
+        "title": "Coal 2026: Analysis and forecast to 2031",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/coal-2026/executive-summary",
+        "accessed": "18 December 2026"
+      },
+      {
+        "author": "International Energy Agency (IEA)",
+        "citeAuthor": "IEA",
+        "year": "2026b",
+        "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+        "accessed": "18 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Global coal demand: 2026 estimate and conditional 2031 outlook",
+        "unit": "billion tonnes per year",
+        "period": "2026 estimate and 2031 conditional forecast; report released 17 December 2026",
+        "method": "Published rounded endpoints from the executive summary of Coal 2026. The 2031 level assumes LNG prices return to pre-conflict levels by early 2028, in line with the market expectations cited by IEA. No values are interpolated for intervening years. Bars start at zero. Tonnes measure coal demand, not emissions or project revenue.",
+        "sourceIds": [
+          1
+        ],
+        "labels": [
+          "2026 estimate",
+          "2031 conditional"
+        ],
+        "values": [
+          8.9,
+          8.64
+        ]
+      }
+    ]
   }
 ]
