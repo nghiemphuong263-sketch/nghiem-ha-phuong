@@ -1351,5 +1351,113 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "standardised-skill-estimates-learning-investments",
+    "title": "Why standardised skill estimates cannot rank learning investments",
+    "description": "A new OECD report compares education and numeracy on a common statistical scale. That comparison needs careful interpretation before informing a learning budget.",
+    "excerpt": "A common statistical scale helps compare associations. It does not make different learning investments equally costly or equally achievable.",
+    "answer": "Can a larger standardised estimate tell us which learning investment deserves the budget? It can help describe a relationship, but it cannot answer that decision alone. The OECD’s Returns to Skills and Training, released on 16 December 2026, analyses the 2022–2023 Survey of Adult Skills. Its evidence is newly published analysis of earlier observations, not a measurement of today’s hiring market. [1]",
+    "category": "research-methods",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-19T09:07:21+07:00",
+    "evidenceAsOf": "2026-12-19",
+    "image": {
+      "src": "https://images.pexels.com/photos/5124870/pexels-photo-5124870.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page": "https://www.pexels.com/photo/person-writing-on-spiral-notebook-5124870/",
+      "photographer": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "alt": "Hands writing in a spiral notebook beside books on a desk"
+    },
+    "sections": [
+      {
+        "heading": "What the two bars compare",
+        "paragraphs": [
+          "The report’s employment comparison gives 1.2 percentage points for education and 0.6 for numeracy, each per standard deviation. That represents about 3.17 years of education or 58.24 numeracy points. The population is adults aged 25–65 in the labour force; the OECD figure is an average of available member-country coefficients. These are adjusted associations. [2]",
+          "From the rounded figures, the difference is 1.2 − 0.6 = 0.6 percentage points and the ratio is 1.2 / 0.6 = 2. Neither calculation establishes that education produces twice the benefit. Both calculations describe the displayed estimates, and neither supplies an uncertainty interval for their difference. The chart therefore presents point estimates without implying that their separation is statistically established."
+        ]
+      },
+      {
+        "heading": "A standard deviation is a scale, not a course",
+        "paragraphs": [
+          "Standardisation expresses a difference relative to the variation in the measured variable. It helps place quantities with different original units on a comparable statistical scale. A year of schooling and a point on a numeracy assessment cannot sensibly be compared merely because each has the number one attached. Converting both to standard deviations addresses that unit problem.",
+          "It leaves a different problem unresolved: how much time, money and institutional support would be needed to change either variable? An observed difference between people is not a description of a feasible programme. A funding decision needs an intervention, a target group, a delivery period and a cost. None of those can be recovered simply by selecting the taller bar.",
+          "This matters for a hypothetical employer choosing between support for further study and a workplace numeracy programme. The chart does not estimate either option. Even if both proposals address a real need, their participants, starting points and assessment methods may differ. Treating their budgets as interchangeable would add an assumption that the published comparison never tested."
+        ]
+      },
+      {
+        "heading": "The denominator changes the question",
+        "paragraphs": [
+          "Employment probability among people already in the labour force is a particular outcome. It is not a measure of whether someone enters the labour force, improves job quality or receives a wage increase. A reader interested in one of those outcomes needs evidence with the matching population and dependent variable. Reusing the employment coefficient for all of them would change the question after the analysis.",
+          "Percentage points also need to remain percentage points. An absolute change in a probability is different from a relative percentage change. Without a stated starting probability, the displayed association cannot be converted into a relative improvement for a particular worker. Nor does an average coefficient describe every country or every person within a country."
+        ]
+      },
+      {
+        "heading": "Adjustment narrows an interpretation",
+        "paragraphs": [
+          "The OECD explicitly cautions that its findings are correlational: unobserved characteristics can affect both learning and labour-market outcomes. [1] Adjustment is useful, but its presence should prompt a question about what the model includes. It should not be treated as a certificate that all alternative explanations have disappeared.",
+          "The report’s training chapter makes the selection problem concrete: employer-supported training may reach workers with strong promotion prospects. Its cross-sectional data cannot compare the same person’s wages before and after training. [3] This does not make the associations useless. It changes their role from a promised return to evidence that can guide a more specific investigation."
+        ]
+      },
+      {
+        "heading": "What would make the budget decision stronger?",
+        "paragraphs": [
+          "A useful next piece of evidence would connect a defined learning activity to a measured change for the intended participants, with a credible comparison and transparent costs. The outcome should match the objective: employment, task performance and wages answer different questions. This is an appraisal principle proposed here, not an additional result from the OECD survey.",
+          "There is counterweight to an overly sceptical reading. Comparable population evidence can reveal patterns that an individual employer’s records cannot show, and it can challenge a claim that qualifications or measured skills have no relevance. The mistake would be to demand that one survey answer every investment question, or to dismiss it because it cannot. Its appropriate contribution is to sharpen the question.",
+          "The three references below are sections of one OECD publication, not independent replications. This article analyses published secondary evidence and introduces no new experiment. The practical implication is to keep the statistical comparison intact while adding the evidence a decision requires. A common scale is valuable; the costs, feasibility and causal effect of changing what it measures still need their own assessment.",
+          "The observation lag adds another boundary. A decision made in December 2026 should not assume that a relationship measured several years earlier captures every subsequent change in recruitment or technology. Updating the surrounding context does not update the underlying coefficients. That is why the release date and the survey period remain visible separately throughout this article."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026b",
+        "title": "Returns to Skills and Training: The Evolving Economic Case",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://www.oecd.org/en/publications/returns-to-skills-and-training_e3adbf54-en.html",
+        "accessed": "19 December 2026"
+      },
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026a",
+        "title": "Education, skills and labour market success",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://www.oecd.org/en/publications/returns-to-skills-and-training_e3adbf54-en/full-report/component-3.html",
+        "accessed": "19 December 2026"
+      },
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026c",
+        "title": "What training pays off?",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://www.oecd.org/en/publications/returns-to-skills-and-training_e3adbf54-en/full-report/component-4.html",
+        "accessed": "19 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Adjusted employment associations per standard deviation",
+        "unit": "percentage points in employment probability",
+        "period": "2022–2023 Survey of Adult Skills; report released 16 December 2026",
+        "method": "Rounded OECD averages from Figure 1.1 and its accompanying text: adults aged 25–65 in the labour force, member countries with available data. Each bar refers to one standard deviation in its own predictor, approximately 3.17 years of education or 58.24 numeracy points. These are adjusted associations, not causal effects or programme returns. Bars begin at zero; confidence intervals are not reproduced, so the gap is not a significance test.",
+        "sourceIds": [
+          2
+        ],
+        "labels": [
+          "Years of education",
+          "Numeracy proficiency"
+        ],
+        "values": [
+          1.2,
+          0.6
+        ]
+      }
+    ]
   }
 ]
