@@ -1459,5 +1459,109 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "electricity-job-growth-career-decisions",
+    "title": "Electricity job growth changes the career question",
+    "description": "New IEA evidence shows uneven energy employment growth. Career decisions need occupation-level checks alongside sector headlines.",
+    "excerpt": "Faster electricity-related hiring is a useful signal, but it does not identify which qualification or local job will pay off.",
+    "answer": "Where should someone looking at an energy career focus their attention? The latest IEA evidence suggests looking beyond the sector’s overall growth rate and examining the occupations behind electrification. World Energy Employment 2026 was released on 15 December 2026. Its main employment observations concern 2025, so this is a fresh analysis of lagged data, not a live vacancy count. [1]",
+    "category": "personal-development",
+    "articleType": "research",
+    "published": true,
+    "publishedAt": "2026-12-20T09:02:21+07:00",
+    "evidenceAsOf": "2026-12-20",
+    "image": {
+      "src": "https://images.pexels.com/photos/5124870/pexels-photo-5124870.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page": "https://www.pexels.com/photo/person-writing-on-spiral-notebook-5124870/",
+      "photographer": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "alt": "Hands writing in a spiral notebook beside books on a desk"
+    },
+    "sections": [
+      {
+        "heading": "An uneven employment expansion",
+        "paragraphs": [
+          "In 2025, employment grew by 1% across the wider economy, 1.6% in energy and 5.7% in electricity-related activities. The last category includes power, electric vehicles, batteries and heat pumps. It overlaps with energy employment and should not be added to it. [2]",
+          "The chart compares annual growth rates, not numbers of openings. Using the published rounded rates, electricity-related growth exceeded energy growth by 5.7 − 1.6 = 4.1 percentage points. Their ratio is 5.7 / 1.6 ≈ 3.6. That ratio describes relative growth rates; it does not mean that a person had 3.6 times the chance of getting hired.",
+          "A growing workforce can coexist with difficult recruitment. The IEA reports that nearly 60% of surveyed companies and experts identified labour and skills shortages. [3] That finding supports investigating bottlenecks, but it does not identify an automatic route into a particular job. An employer seeking an experienced technician may have little demand for a new entrant without supervised practical training."
+        ]
+      },
+      {
+        "heading": "A sector signal needs an occupational explanation",
+        "paragraphs": [
+          "For a career decision, a useful distinction is between the technology attracting investment and the work needed to deliver it. A project may require design, installation, maintenance, procurement and coordination. Those roles have different entry requirements. A headline about electricity growth cannot tell a student whether technical certification, an engineering degree or operational experience is the relevant next step.",
+          "Consider a hypothetical graduate with logistics experience who is interested in battery manufacturing. The industry label alone supplies little guidance. A materials-planning role and an electrical-maintenance role may sit in the same facility while requiring different evidence of competence. The graduate would need to compare actual responsibilities with existing strengths before choosing further training. This example illustrates a decision process, not a reported placement outcome.",
+          "The same logic applies to location. An expanding global activity may be concentrated far from the person considering it. Moving can change housing costs, language requirements and the recognition of qualifications. These are questions to investigate, rather than assumptions that can be settled with a global employment series. A promising market does not remove the need to assess personal feasibility."
+        ]
+      },
+      {
+        "heading": "Shortages do not guarantee attractive jobs",
+        "paragraphs": [
+          "A shortage can reflect several possibilities: a genuine lack of qualified applicants, difficult working conditions, limited mobility or a mismatch between offered terms and applicants’ expectations. The aggregate survey finding cannot separate all these explanations for an individual employer. A career plan that treats every shortage as a wage opportunity would therefore move beyond the evidence.",
+          "There is also a reasonable counterargument to specialising too quickly. A narrow qualification may suit one employer but leave fewer options if a project changes. Transferable analytical and communication skills can preserve flexibility. This does not establish that general skills always outperform technical training. It means the decision should consider both the immediate entry requirement and how widely the acquired competence can be used."
+        ]
+      },
+      {
+        "heading": "What a stronger career case would contain",
+        "paragraphs": [
+          "The next layer of evidence should be local and specific: job descriptions from identifiable employers, recurring qualification requirements, realistic entry routes and the full cost of learning. Comparing several employers would help distinguish a portable requirement from a company-specific preference. These are proposed checks for using the report, not additional findings from its dataset.",
+          "Timing deserves equal attention. A course can take longer than the recruitment cycle that initially attracted interest. The useful question is whether the learning remains relevant across plausible changes in project timing and employer demand. A small, verifiable practical assignment or conversation about duties may clarify that question before a large financial commitment, without promising an employment outcome.",
+          "The report combines workforce estimates with a survey of 750 firms and other stakeholders. These are different evidence types, and the survey should not be read as a census of all employers. [1] The three references here belong to the same IEA publication and launch materials, so they are not independent confirmations. This article is secondary analysis, not original field research.",
+          "The practical implication is to use the growth comparison to choose where to investigate, then use occupation-level evidence to decide what to learn. That preserves the value of the new report while respecting its limits. Faster employment growth is a reason to ask more precise career questions; a training purchase still needs a convincing link between the person, the role and the required competence."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "International Energy Agency",
+        "citeAuthor": "IEA",
+        "year": "2026c",
+        "title": "World Energy Employment 2026",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/world-energy-employment-2026",
+        "accessed": "20 December 2026"
+      },
+      {
+        "author": "International Energy Agency",
+        "citeAuthor": "IEA",
+        "year": "2026b",
+        "title": "Executive summary: World Energy Employment 2026",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/reports/world-energy-employment-2026/executive-summary",
+        "accessed": "20 December 2026"
+      },
+      {
+        "author": "International Energy Agency",
+        "citeAuthor": "IEA",
+        "year": "2026a",
+        "title": "Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty",
+        "publisher": "IEA, Paris",
+        "url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty",
+        "accessed": "20 December 2026"
+      }
+    ],
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Global employment growth across overlapping activity groups",
+        "unit": "percent annual employment growth",
+        "period": "2025; report released 15 December 2026",
+        "method": "Published rounded growth rates from the IEA executive summary. Electricity-related employment includes power, electric vehicles, batteries and heat pumps. Groups overlap and must not be added. Rates describe employment stocks, not vacancies or individual hiring probabilities. Bars begin at zero.",
+        "sourceIds": [
+          2
+        ],
+        "labels": [
+          "Wider economy",
+          "Energy sector",
+          "Electricity-related"
+        ],
+        "values": [
+          1,
+          1.6,
+          5.7
+        ]
+      }
+    ]
   }
 ]
