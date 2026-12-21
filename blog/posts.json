@@ -1563,5 +1563,71 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "how-to-audit-workplace-ai-access",
+    "title": "How to audit who can actually use AI at work",
+    "description": "A practical audit of AI access, permissions and training time, informed by a new OECD paper on women and AI in European workplaces.",
+    "excerpt": "Separate eligibility, account access and actual use before interpreting a workplace AI adoption gap.",
+    "answer": "How can an organisation check whether employees have a fair opportunity to use its approved AI tools? Start by separating access from use, then examine the practical conditions behind both. The OECD paper Women and AI in European workplaces, released on 17 December 2026, combines European occupational analysis with case studies of seven German firms. Its abstract highlights licence restrictions and training time among possible organisational barriers. The procedure below is a proposed workplace audit, not a method validated by those case studies. [1]",
+    "category": "applied-ai",
+    "articleType": "how-to",
+    "published": true,
+    "publishedAt": "2026-12-21T09:00:58+07:00",
+    "image": {
+      "src": "https://images.pexels.com/photos/5985294/pexels-photo-5985294.jpeg?auto=compress&w=1600",
+      "page": "https://www.pexels.com/photo/person-working-on-laptop-sitting-at-wooden-table-with-books-5985294/",
+      "photographer": "cottonbro studio",
+      "license": "https://www.pexels.com/license/",
+      "alt": "A hand using a laptop beside stacked books on a wooden table"
+    },
+    "sections": [
+      {
+        "heading": "1. Define the tool, task and eligible population",
+        "paragraphs": [
+          "Choose one approved tool and a clear work purpose. Reviewing access to an internal writing assistant is more manageable than asking whether everyone uses AI. Record the tool version, permitted tasks, applicable data rules and observation dates. Include employees whose duties make the tool relevant, while documenting justified exclusions. A restriction for confidential data should remain visible rather than being silently counted as employee reluctance.",
+          "Agree on what the audit will decide: account allocation, training arrangements or a further investigation. Do not start with a target that every employee must become an active user. Some roles may have little appropriate use for the selected tool. The aim is to identify avoidable barriers, while retaining legitimate differences in work requirements."
+        ]
+      },
+      {
+        "heading": "2. Map the route from eligibility to use",
+        "paragraphs": [
+          "Build a simple record with separate fields for eligibility, manager approval, account activation, usable device access, training availability and reported use. For each field, state its source and the date checked. An assigned licence is not proof that the employee can sign in during a shift. A completed training registration is not proof that there was protected time to attend.",
+          "Use the minimum information needed for the decision. Prefer aggregated reporting and existing authorised records; explain any voluntary questions and allow people to decline. Avoid collecting prompts, personal conversations or sensitive work content merely to prove usage. Agree with the relevant privacy and employee representatives how small groups will be protected before publishing comparisons."
+        ]
+      },
+      {
+        "heading": "3. Calculate rates with explicit denominators",
+        "paragraphs": [
+          "Define access rate as employees with working access divided by eligible employees, multiplied by 100. Define use among those with access separately. Keep missing or unconfirmed records in their own category. Otherwise, an incomplete account list can be mistaken for non-use. State whether use is self-reported or measured through an authorised aggregate log; the two measures should not be treated as identical.",
+          "Compare relevant groups only when the records support it. A difference between two percentages is a percentage-point gap. Report the group counts alongside the rates, and avoid naming individuals in small categories. Do not create a league table of teams whose jobs, eligibility or observation periods differ. A neat chart cannot repair a mismatched denominator."
+        ]
+      },
+      {
+        "heading": "4. Ask what explains the gap",
+        "paragraphs": [
+          "Review barriers with employees and managers before assigning an explanation. Ask whether account requests are processed consistently, whether guidance is clear and whether training can be attended within paid working time. Include part-time and shift arrangements in that discussion. Treat an explanation as a hypothesis until records or further enquiry support it; a group difference alone cannot establish discrimination, preference or skill.",
+          "There may be counterevidence to the first explanation. A team with fewer activations might have stricter confidentiality requirements or little suitable work for the tool. Conversely, equal account allocation might conceal unequal opportunities to practise. Check both possibilities. The audit is more useful when it can distinguish a justified restriction from an administrative obstacle than when it simply labels a rate as good or bad."
+        ]
+      },
+      {
+        "heading": "5. Test a specific improvement and review it",
+        "paragraphs": [
+          "Choose a change that matches the identified obstacle, such as a clearer request route or additional training sessions within working hours. Assign an owner and a review date. Recalculate the same measures using the same definitions, and record staffing or policy changes that may affect the comparison. An improvement after the change is encouraging, but without a credible comparison it is not proof that the intervention caused it.",
+          "Finish with a short decision record: scope, definitions, sources, unresolved gaps, the chosen action and its review date. This guide uses the newly released paper’s abstract as a prompt for practical checks; it does not claim a full-text review or generalise its cases to all organisations. The publication date is not the observation period of every study component. Local records are needed to establish the current situation in the workplace being reviewed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "author": "OECD",
+        "citeAuthor": "OECD",
+        "year": "2026",
+        "title": "Women and AI in European workplaces",
+        "publisher": "OECD Publishing, Paris",
+        "url": "https://www.oecd.org/en/publications/women-and-ai-in-european-workplaces_bebbf316-en.html",
+        "accessed": "21 December 2026"
+      }
+    ]
   }
 ]
